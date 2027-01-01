@@ -1,0 +1,18 @@
+# Nmap 7.991 scan initiated Fri Jan  1 16:49:47 2027 as: /usr/lib/nmap/nmap --privileged -sC -sV -Pn -p3306 -oN /mnt/c/Users/uznbc/AppData/Local/Temp/claude/s/840590893003/scratchpad/sequel/services.txt 10.129.95.232
+Nmap scan report for 10.129.95.232
+Host is up (0.23s latency).
+
+PORT     STATE SERVICE VERSION
+3306/tcp open  mysql?
+| mysql-info: 
+|   Protocol: 10
+|   Version: 5.5.5-10.3.27-MariaDB-0+deb10u1
+|   Thread ID: 66
+|   Capabilities flags: 63486
+|   Some Capabilities: Speaks41ProtocolOld, Support41Auth, IgnoreSpaceBeforeParenthesis, IgnoreSigpipes, InteractiveClient, DontAllowDatabaseTableColumn, FoundRows, SupportsTransactions, ODBCClient, SupportsLoadDataLocal, SupportsCompression, Speaks41ProtocolNew, ConnectWithDatabase, LongColumnFlag, SupportsAuthPlugins, SupportsMultipleStatments, SupportsMultipleResults
+|   Status: Autocommit
+|   Salt: LIiWV)gM-7l=*YcdK-?2
+|_  Auth Plugin Name: mysql_native_password
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Jan  1 16:53:24 2027 -- 1 IP address (1 host up) scanned in 216.99 seconds

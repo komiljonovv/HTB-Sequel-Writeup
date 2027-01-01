@@ -1,0 +1,9 @@
+# Nmap 7.991 scan initiated Fri Jan  1 16:48:42 2027 as: /usr/lib/nmap/nmap --privileged -p- --min-rate 1500 -T4 -Pn -oN /mnt/c/Users/uznbc/AppData/Local/Temp/claude/s/840590893003/scratchpad/sequel/allports.txt 10.129.95.232
+Warning: 10.129.95.232 giving up on port because retransmission cap hit (6).
+Nmap scan report for 10.129.95.232
+Host is up (0.22s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT     STATE SERVICE
+3306/tcp open  mysql
+
+# Nmap done at Fri Jan  1 16:49:47 2027 -- 1 IP address (1 host up) scanned in 64.69 seconds
